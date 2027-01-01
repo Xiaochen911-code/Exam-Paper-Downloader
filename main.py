@@ -1010,6 +1010,36 @@ class AboutPage(QWidget):
         self.source_label.setAlignment(Qt.AlignCenter)
         layout.addWidget(self.source_label)
 
+        # === 分隔线 ===
+        from PyQt5.QtWidgets import QFrame
+        line = QFrame()
+        line.setFrameShape(QFrame.HLine)
+        line.setFrameShadow(QFrame.Plain)
+        line.setStyleSheet("color: #ccc;")
+        line.setFixedWidth(300)
+        layout.addWidget(line, 0, Qt.AlignCenter)
+
+        # === 版权声明 ===
+        self.copyright_label = CaptionLabel("2次创作须遵循MIT协议")
+        self.copyright_label.setAlignment(Qt.AlignCenter)
+        layout.addWidget(self.copyright_label)
+
+        self.author_label = CaptionLabel("版权所有 © 小陈")
+        self.author_label.setAlignment(Qt.AlignCenter)
+        layout.addWidget(self.author_label)
+
+        # === GitHub ===
+        self.github_label = CaptionLabel("GitHub: Xiaochen911-code")
+        self.github_label.setAlignment(Qt.AlignCenter)
+        self.github_label.setStyleSheet("color: #0067c0;")
+        layout.addWidget(self.github_label)
+
+        # === Bilibili ===
+        self.bilibili_label = CaptionLabel("Bilibili: mc_小陈呀")
+        self.bilibili_label.setAlignment(Qt.AlignCenter)
+        self.bilibili_label.setStyleSheet("color: #fb7299;")
+        layout.addWidget(self.bilibili_label)
+
         layout.addStretch()
 
         # === 动画：图标缓慢脉冲缩放（丝滑呼吸效果） ===
