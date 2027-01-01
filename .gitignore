@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# 数据文件（用户运行时生成）
+data/
+downloads/
+extracted/
+
+# IDE
+.vscode/
+.idea/
+
+# 打包输出
+*.spec
