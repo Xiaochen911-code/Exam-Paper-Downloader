@@ -1,4 +1,5 @@
-# 第一试卷网下载器![图标](assets/app_icon.png)
+# 第一试卷网下载器
+![图标](assets/app_icon.png)
 
 基于 **PyQt5 + FluentUI3** 的桌面试卷下载工具，支持 aria2 多线程加速下载、7-Zip 自动解压、试卷管理。
 
